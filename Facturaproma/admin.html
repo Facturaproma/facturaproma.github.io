@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Facturazen a changé d’adresse</title>
+<script>
+// /Facturaproma/app.html?x=1#y devient https://facturazen.ma/app.html?x=1#y (la destination est toujours facturazen.ma)
+location.replace('https://facturazen.ma/' + location.pathname.replace(/^\/+(facturaproma(\/+|$))?/i, '') + location.search + location.hash);
+</script>
+</head>
+<body>
+<p>Facturazen a changé d’adresse : <a href="https://facturazen.ma/">facturazen.ma</a></p>
+<p lang="ar" dir="rtl">تغيّر عنوان Facturazen: <a href="https://facturazen.ma/">facturazen.ma</a></p>
+</body>
+</html>
